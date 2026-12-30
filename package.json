@@ -1,0 +1,26 @@
+{
+  "name": "wait-for-input-public",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original deterministic motion-graphics study with a Remotion source and a Windows offline renderer",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "prepare-demo": "node prepare.cjs",
+    "studio": "node studio.cjs",
+    "bundle": "node bundle-check.cjs",
+    "test": "node test.cjs",
+    "offline": "node render.cjs offline",
+    "remotion": "node render.cjs remotion",
+    "verify": "node verify.cjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  }
+}
